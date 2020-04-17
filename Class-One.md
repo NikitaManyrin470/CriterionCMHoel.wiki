@@ -2,4 +2,4 @@ Mr. Hoel explains the values of using GitHub, specifically GitHub wiki as most c
 
 
 
-https://pbs.twimg.com/media/D-45A1tWwAAyXwg.jpg
+![](https://pbs.twimg.com/media/D-45A1tWwAAyXwg.jpg)
